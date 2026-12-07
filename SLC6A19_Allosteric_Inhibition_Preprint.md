@@ -225,7 +225,7 @@ This computational synthesis carries five explicit methodological boundaries:
 
 **Author Contributions (CRediT):** Jacob M. Bailey — Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing – original draft, Writing – review & editing.  
 **Author Disclosures:** Jacob M. Bailey is an independent researcher and reports no financial conflicts of interest, industry funding, patent applications, or commercial affiliations related to SLC6A19, Pfizer, Mitsubishi Tanabe Pharma, Jnana Therapeutics, Otsuka Pharmaceutical, Changchun GeneScience, BioMarin, or PTC Therapeutics.  
-**Data & Code Availability:** All portable Python analysis scripts (`pdb_slc6a19_allosteric_sasa.py`, `validate_slc6a19_analogs_rdkit.py`, `faers_pku_safety_analysis.py`, `clinical_genetics_slc6a19_audit.py`, `make_slc6a19_figures.py`, `build_pdf.py`), derived CSV datasets, JSON forensics audits, and 300-DPI figures are archived openly under an MIT license at `https://github.com/jmbailey-bio/SLC6A19-Allosteric-Inhibition`.
+**Data & Code Availability:** All portable Python analysis scripts (`pdb_slc6a19_allosteric_sasa.py`, `validate_slc6a19_analogs_rdkit.py`, `faers_pku_safety_analysis.py`, `clinical_genetics_slc6a19_audit.py`, `make_slc6a19_figures.py`, `build_pdf.py`), derived CSV datasets, JSON forensics audits, and 300-DPI figures are archived openly under an MIT license at `https://github.com/jmbailey-bio/SLC6A19-Allosteric-Inhibition` and permanently archived on Zenodo at `https://doi.org/10.5281/zenodo.24926298`.
 
 ---
 

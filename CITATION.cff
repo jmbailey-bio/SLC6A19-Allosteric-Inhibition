@@ -12,6 +12,7 @@ date-released: "2026-12-07"
 version: "1.0.0"
 license: MIT
 repository-code: "https://github.com/jmbailey-bio/SLC6A19-Allosteric-Inhibition"
+doi: "10.5281/zenodo.24926298"
 keywords:
   - SLC6A19
   - B0AT1
