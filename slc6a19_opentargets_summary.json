@@ -1,0 +1,638 @@
+{
+  "generated_utc": "2026-12-07T09:23:44Z",
+  "source": "Open Targets Platform v4 GraphQL API (live query)",
+  "genes_audited": [
+    "SLC6A19",
+    "PAH",
+    "ACE2",
+    "CLTRN",
+    "SLC6A18",
+    "SLC6A15"
+  ],
+  "missing_value_policy": "Any absent/null constraint or disease-score field is preserved as an empty string rather than coerced to zero.",
+  "gene_details": {
+    "SLC6A19": {
+      "ensembl_id": "ENSG00000174358",
+      "approved_name": "solute carrier family 6 member 19",
+      "chromosome": "5",
+      "genetic_constraint": {
+        "syn": {
+          "constraintType": "syn",
+          "exp": 374.8999938964844,
+          "obs": 392,
+          "oe": 1.0456000566482544,
+          "oeLower": 0.9628499746322632,
+          "oeUpper": 1.1368000507354736,
+          "score": -0.5270799994468689,
+          "upperRank": null,
+          "upperBin": null,
+          "upperBin6": null
+        },
+        "mis": {
+          "constraintType": "mis",
+          "exp": 851.5599975585938,
+          "obs": 813,
+          "oe": 0.9547200202941895,
+          "oeLower": 0.9014599919319153,
+          "oeUpper": 1.0117000341415405,
+          "score": 0.5634899735450745,
+          "upperRank": null,
+          "upperBin": null,
+          "upperBin6": null
+        },
+        "lof": {
+          "constraintType": "lof",
+          "exp": 68.34500122070312,
+          "obs": 67,
+          "oe": 0.9803199768066406,
+          "oeLower": 0.8051499724388123,
+          "oeUpper": 1.2014000415802002,
+          "score": 8.579499743889922e-23,
+          "upperRank": 13731,
+          "upperBin": 7,
+          "upperBin6": 4
+        }
+      },
+      "sm_tractability": [
+        "Structure with Ligand",
+        "Druggable Family"
+      ],
+      "ab_tractability": [
+        "UniProt loc high conf",
+        "GO CC high conf",
+        "UniProt SigP or TMHMM"
+      ],
+      "total_associated_diseases": 483,
+      "top_10_diseases": [
+        {
+          "id": "MONDO_0009324",
+          "name": "Hartnup disease",
+          "score": 0.8449
+        },
+        {
+          "id": "MONDO_0009448",
+          "name": "iminoglycinuria",
+          "score": 0.6163
+        },
+        {
+          "id": "HP_0003108",
+          "name": "Hyperglycinuria",
+          "score": 0.5585
+        },
+        {
+          "id": "EFO_0010819",
+          "name": "clonal hematopoiesis",
+          "score": 0.3026
+        },
+        {
+          "id": "MONDO_0006763",
+          "name": "frozen shoulder",
+          "score": 0.2105
+        },
+        {
+          "id": "MONDO_0003847",
+          "name": "hereditary disease",
+          "score": 0.1933
+        },
+        {
+          "id": "MONDO_0001384",
+          "name": "myopia",
+          "score": 0.1109
+        },
+        {
+          "id": "EFO_0004207",
+          "name": "pathological myopia",
+          "score": 0.1109
+        },
+        {
+          "id": "MONDO_0024331",
+          "name": "colorectal carcinoma",
+          "score": 0.0891
+        },
+        {
+          "id": "MONDO_0007763",
+          "name": "nonpapillary renal cell carcinoma",
+          "score": 0.0755
+        }
+      ]
+    },
+    "PAH": {
+      "ensembl_id": "ENSG00000171759",
+      "approved_name": "phenylalanine hydroxylase",
+      "chromosome": "12",
+      "genetic_constraint": {
+        "syn": {
+          "constraintType": "syn",
+          "exp": 196.24000549316406,
+          "obs": 195,
+          "oe": 0.9937000274658203,
+          "oeLower": 0.8844199776649475,
+          "oeUpper": 1.11899995803833,
+          "score": 0.052657999098300934,
+          "upperRank": null,
+          "upperBin": null,
+          "upperBin6": null
+        },
+        "mis": {
+          "constraintType": "mis",
+          "exp": 542.760009765625,
+          "obs": 579,
+          "oe": 1.0667999982833862,
+          "oeLower": 0.9966899752616882,
+          "oeUpper": 1.1426000595092773,
+          "score": -0.6634200215339661,
+          "upperRank": null,
+          "upperBin": null,
+          "upperBin6": null
+        },
+        "lof": {
+          "constraintType": "lof",
+          "exp": 62.04800033569336,
+          "obs": 64,
+          "oe": 1.031499981880188,
+          "oeLower": 0.8434000015258789,
+          "oeUpper": 1.2700999975204468,
+          "score": 7.05520022503819e-23,
+          "upperRank": 14575,
+          "upperBin": 7,
+          "upperBin6": 4
+        }
+      },
+      "sm_tractability": [
+        "Approved Drug",
+        "Structure with Ligand",
+        "High-Quality Pocket",
+        "Druggable Family"
+      ],
+      "ab_tractability": [],
+      "total_associated_diseases": 1507,
+      "top_10_diseases": [
+        {
+          "id": "MONDO_0009861",
+          "name": "phenylketonuria",
+          "score": 0.8932
+        },
+        {
+          "id": "MONDO_0016543",
+          "name": "hyperphenylalaninemia due to tetrahydrobiopterin deficiency",
+          "score": 0.6786
+        },
+        {
+          "id": "MONDO_0003847",
+          "name": "hereditary disease",
+          "score": 0.5525
+        },
+        {
+          "id": "MONDO_0009863",
+          "name": "BH4-deficient hyperphenylalaninemia A",
+          "score": 0.5375
+        },
+        {
+          "id": "MONDO_0024533",
+          "name": "pulmonary hypertension, primary, 1",
+          "score": 0.4628
+        },
+        {
+          "id": "MONDO_0014679",
+          "name": "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis",
+          "score": 0.4158
+        },
+        {
+          "id": "MONDO_0019335",
+          "name": "mild hyperphenylalaninemia",
+          "score": 0.3827
+        },
+        {
+          "id": "EFO_0008572",
+          "name": "malnutrition",
+          "score": 0.3699
+        },
+        {
+          "id": "MONDO_0017389",
+          "name": "tetrahydrobiopterin-responsive hyperphenylalaninemia/phenylketonuria",
+          "score": 0.3696
+        },
+        {
+          "id": "MONDO_0016366",
+          "name": "maternal phenylketonuria",
+          "score": 0.3696
+        }
+      ]
+    },
+    "ACE2": {
+      "ensembl_id": "ENSG00000130234",
+      "approved_name": "angiotensin converting enzyme 2",
+      "chromosome": "X",
+      "genetic_constraint": {
+        "syn": {
+          "constraintType": "syn",
+          "exp": 206.7100067138672,
+          "obs": 195,
+          "oe": 0.94336998462677,
+          "oeLower": 0.8396199941635132,
+          "oeUpper": 1.0622999668121338,
+          "score": 0.48576998710632324,
+          "upperRank": null,
+          "upperBin": null,
+          "upperBin6": null
+        },
+        "mis": {
+          "constraintType": "mis",
+          "exp": 589.9299926757812,
+          "obs": 516,
+          "oe": 0.8746899962425232,
+          "oeLower": 0.8139600157737732,
+          "oeUpper": 0.9407299757003784,
+          "score": 1.2980999946594238,
+          "upperRank": null,
+          "upperBin": null,
+          "upperBin6": null
+        },
+        "lof": {
+          "constraintType": "lof",
+          "exp": 65.14399719238281,
+          "obs": 15,
+          "oe": 0.2302599996328354,
+          "oeLower": 0.1540600061416626,
+          "oeUpper": 0.35455000400543213,
+          "score": 1,
+          "upperRank": 1758,
+          "upperBin": 0,
+          "upperBin6": 0
+        }
+      },
+      "sm_tractability": [
+        "Structure with Ligand",
+        "High-Quality Ligand",
+        "High-Quality Pocket",
+        "Druggable Family"
+      ],
+      "ab_tractability": [
+        "UniProt loc high conf",
+        "GO CC high conf",
+        "UniProt SigP or TMHMM"
+      ],
+      "total_associated_diseases": 2482,
+      "top_10_diseases": [
+        {
+          "id": "MONDO_0100096",
+          "name": "COVID-19",
+          "score": 0.684
+        },
+        {
+          "id": "MONDO_0005091",
+          "name": "severe acute respiratory syndrome",
+          "score": 0.5562
+        },
+        {
+          "id": "MONDO_0005559",
+          "name": "neurodegenerative disease",
+          "score": 0.4217
+        },
+        {
+          "id": "MONDO_0004975",
+          "name": "Alzheimer disease",
+          "score": 0.2086
+        },
+        {
+          "id": "MONDO_0005180",
+          "name": "Parkinson disease",
+          "score": 0.2063
+        },
+        {
+          "id": "MONDO_0002561",
+          "name": "lysosomal storage disease",
+          "score": 0.1797
+        },
+        {
+          "id": "MONDO_0000568",
+          "name": "autoimmune disorder of central nervous system",
+          "score": 0.1402
+        },
+        {
+          "id": "MONDO_0005138",
+          "name": "lung carcinoma",
+          "score": 0.1258
+        },
+        {
+          "id": "MONDO_0008903",
+          "name": "lung cancer",
+          "score": 0.1257
+        },
+        {
+          "id": "MONDO_0005045",
+          "name": "hypertrophic cardiomyopathy",
+          "score": 0.1228
+        }
+      ]
+    },
+    "CLTRN": {
+      "ensembl_id": "ENSG00000147003",
+      "approved_name": "collectrin, amino acid transport regulator",
+      "chromosome": "X",
+      "genetic_constraint": {
+        "syn": {
+          "constraintType": "syn",
+          "exp": 56.47999954223633,
+          "obs": 58,
+          "oe": 1.026900053024292,
+          "oeLower": 0.8314300179481506,
+          "oeUpper": 1.277899980545044,
+          "score": -0.12066999822854996,
+          "upperRank": null,
+          "upperBin": null,
+          "upperBin6": null
+        },
+        "mis": {
+          "constraintType": "mis",
+          "exp": 165.1199951171875,
+          "obs": 154,
+          "oe": 0.932640016078949,
+          "oeLower": 0.8182100057601929,
+          "oeUpper": 1.066100001335144,
+          "score": 0.36917001008987427,
+          "upperRank": null,
+          "upperBin": null,
+          "upperBin6": null
+        },
+        "lof": {
+          "constraintType": "lof",
+          "exp": 14.461999893188477,
+          "obs": 12,
+          "oe": 0.8297799825668335,
+          "oeLower": 0.531719982624054,
+          "oeUpper": 1.3444000482559204,
+          "score": 0.0002284600050188601,
+          "upperRank": 15299,
+          "upperBin": 8,
+          "upperBin6": 5
+        }
+      },
+      "sm_tractability": [],
+      "ab_tractability": [
+        "UniProt loc high conf",
+        "GO CC high conf",
+        "UniProt SigP or TMHMM"
+      ],
+      "total_associated_diseases": 515,
+      "top_10_diseases": [
+        {
+          "id": "MONDO_0009324",
+          "name": "Hartnup disease",
+          "score": 0.3799
+        },
+        {
+          "id": "MONDO_0005260",
+          "name": "autism",
+          "score": 0.1109
+        },
+        {
+          "id": "MONDO_0002492",
+          "name": "acute kidney injury",
+          "score": 0.0929
+        },
+        {
+          "id": "MONDO_0019006",
+          "name": "familial idiopathic steroid-resistant nephrotic syndrome",
+          "score": 0.0825
+        },
+        {
+          "id": "MONDO_0100313",
+          "name": "focal segmental glomerulosclerosis",
+          "score": 0.0792
+        },
+        {
+          "id": "MONDO_0019005",
+          "name": "nephronophthisis",
+          "score": 0.0758
+        },
+        {
+          "id": "MONDO_0015612",
+          "name": "Dent disease",
+          "score": 0.0695
+        },
+        {
+          "id": "MONDO_0013327",
+          "name": "primary hyperoxaluria type 3",
+          "score": 0.068
+        },
+        {
+          "id": "MONDO_0002474",
+          "name": "primary hyperoxaluria",
+          "score": 0.0679
+        },
+        {
+          "id": "MONDO_0010225",
+          "name": "Dent disease type 1",
+          "score": 0.0642
+        }
+      ]
+    },
+    "SLC6A18": {
+      "ensembl_id": "ENSG00000164363",
+      "approved_name": "solute carrier family 6 member 18",
+      "chromosome": "5",
+      "genetic_constraint": {
+        "syn": {
+          "constraintType": "syn",
+          "exp": 365.80999755859375,
+          "obs": 382,
+          "oe": 1.0442999601364136,
+          "oeLower": 0.9605799913406372,
+          "oeUpper": 1.1365000009536743,
+          "score": -0.5051199793815613,
+          "upperRank": null,
+          "upperBin": null,
+          "upperBin6": null
+        },
+        "mis": {
+          "constraintType": "mis",
+          "exp": 836.6500244140625,
+          "obs": 793,
+          "oe": 0.9478300213813782,
+          "oeLower": 0.894320011138916,
+          "oeUpper": 1.0051000118255615,
+          "score": 0.643559992313385,
+          "upperRank": null,
+          "upperBin": null,
+          "upperBin6": null
+        },
+        "lof": {
+          "constraintType": "lof",
+          "exp": 62.869998931884766,
+          "obs": 58,
+          "oe": 0.922540009021759,
+          "oeLower": 0.7469199895858765,
+          "oeUpper": 1.1480000019073486,
+          "score": 1.0972999570998222e-18,
+          "upperRank": 13042,
+          "upperBin": 7,
+          "upperBin6": 4
+        }
+      },
+      "sm_tractability": [
+        "Druggable Family"
+      ],
+      "ab_tractability": [
+        "GO CC high conf",
+        "UniProt SigP or TMHMM"
+      ],
+      "total_associated_diseases": 308,
+      "top_10_diseases": [
+        {
+          "id": "MONDO_0005159",
+          "name": "prostate carcinoma",
+          "score": 0.4036
+        },
+        {
+          "id": "MONDO_0002278",
+          "name": "benign colon neoplasm",
+          "score": 0.3907
+        },
+        {
+          "id": "MONDO_0005575",
+          "name": "colorectal cancer",
+          "score": 0.3246
+        },
+        {
+          "id": "MONDO_0021063",
+          "name": "malignant colon neoplasm",
+          "score": 0.3124
+        },
+        {
+          "id": "MONDO_0002271",
+          "name": "colon adenocarcinoma",
+          "score": 0.3124
+        },
+        {
+          "id": "MONDO_0005008",
+          "name": "colorectal adenocarcinoma",
+          "score": 0.305
+        },
+        {
+          "id": "MONDO_0005377",
+          "name": "nephrotic syndrome",
+          "score": 0.2834
+        },
+        {
+          "id": "MONDO_0006763",
+          "name": "frozen shoulder",
+          "score": 0.1805
+        },
+        {
+          "id": "MONDO_0005093",
+          "name": "skin disorder",
+          "score": 0.1006
+        },
+        {
+          "id": "MONDO_0019006",
+          "name": "familial idiopathic steroid-resistant nephrotic syndrome",
+          "score": 0.1004
+        }
+      ]
+    },
+    "SLC6A15": {
+      "ensembl_id": "ENSG00000072041",
+      "approved_name": "solute carrier family 6 member 15",
+      "chromosome": "12",
+      "genetic_constraint": {
+        "syn": {
+          "constraintType": "syn",
+          "exp": 301.0199890136719,
+          "obs": 347,
+          "oe": 1.1526999473571777,
+          "oeLower": 1.055999994277954,
+          "oeUpper": 1.2597999572753906,
+          "score": -1.5810999870300293,
+          "upperRank": null,
+          "upperBin": null,
+          "upperBin6": null
+        },
+        "mis": {
+          "constraintType": "mis",
+          "exp": 874.2999877929688,
+          "obs": 747,
+          "oe": 0.8543999791145325,
+          "oeLower": 0.8047500252723694,
+          "oeUpper": 0.9076399803161621,
+          "score": 1.8360999822616577,
+          "upperRank": null,
+          "upperBin": null,
+          "upperBin6": null
+        },
+        "lof": {
+          "constraintType": "lof",
+          "exp": 68.45700073242188,
+          "obs": 33,
+          "oe": 0.4820599853992462,
+          "oeLower": 0.365339994430542,
+          "oeUpper": 0.644569993019104,
+          "score": 0.0009279900114051998,
+          "upperRank": 5190,
+          "upperBin": 2,
+          "upperBin6": 1
+        }
+      },
+      "sm_tractability": [
+        "Druggable Family"
+      ],
+      "ab_tractability": [
+        "GO CC high conf",
+        "UniProt SigP or TMHMM"
+      ],
+      "total_associated_diseases": 110,
+      "top_10_diseases": [
+        {
+          "id": "EFO_0000266",
+          "name": "aortic stenosis",
+          "score": 0.405
+        },
+        {
+          "id": "MONDO_0005833",
+          "name": "lymphatic system disorder",
+          "score": 0.336
+        },
+        {
+          "id": "MONDO_0004634",
+          "name": "vein disorder",
+          "score": 0.336
+        },
+        {
+          "id": "EFO_0008496",
+          "name": "chronic hepatitis",
+          "score": 0.3247
+        },
+        {
+          "id": "MONDO_0005391",
+          "name": "restless legs syndrome",
+          "score": 0.3054
+        },
+        {
+          "id": "EFO_0003924",
+          "name": "hair color",
+          "score": 0.3027
+        },
+        {
+          "id": "EFO_0004329",
+          "name": "alcohol drinking",
+          "score": 0.295
+        },
+        {
+          "id": "MONDO_0005098",
+          "name": "stroke disorder",
+          "score": 0.295
+        },
+        {
+          "id": "EFO_0007755",
+          "name": "atopic march",
+          "score": 0.2812
+        },
+        {
+          "id": "MONDO_0004980",
+          "name": "atopic eczema",
+          "score": 0.2809
+        }
+      ]
+    }
+  }
+}

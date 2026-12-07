@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this structural analysis, pharmacovigilance dataset, or reproducible code, please cite this work as below."
+type: software
+title: "Structural Deconvolution of Human SLC6A19 (B0AT1) Allosteric Inhibition Across 14 Cryo-EM States, Hartnup Variant Mapping, Indication-Stratified PKU Pharmacovigilance, and Peripherally Restricted Analog Design"
+authors:
+  - family-names: "Bailey"
+    given-names: "Jacob M."
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    email: "jacob.michael.bailey@gmail.com"
+    affiliation: "Independent Researcher"
+date-released: "2026-12-07"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/jmbailey-bio/SLC6A19-Allosteric-Inhibition"
+keywords:
+  - SLC6A19
+  - B0AT1
+  - phenylketonuria
+  - allosteric inhibition
+  - cryo-EM
+  - Shrake-Rupley SASA
+  - Hartnup disorder
+  - OpenFDA FAERS
+  - pharmacovigilance
+  - RDKit

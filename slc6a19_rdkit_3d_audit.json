@@ -1,0 +1,168 @@
+{
+  "generated_utc": "2026-12-07T09:24:12Z",
+  "methodology": {
+    "conformer_engine": "RDKit ETKDGv3 (200 conformers, randomSeed=2026) + MMFF94 minimization (maxIters=400)",
+    "superposition": "Exact Kabsch SVD on relaxed-MCS heavy-atom scaffold vs native cryo-EM coordinates",
+    "clash_criterion": "Heavy-atom minimum distance < 2.50 A against full receptor complex",
+    "bounded_refit_bounds": "Max translation <= 1.00 A, max rotation <= 15.0 deg (Powell optimization)",
+    "cns_mpo_definition": "Wager 2010 6-component CNS MPO (cLogP, cLogD7.4 proxy, MW, TPSA, HBD, basic-pKa proxy); <4.0 denotes lower predicted BBB penetration",
+    "epistemology": "All 8 analogs are unsynthesized, unassayed in silico hypotheses; 3D superposition does not estimate binding free energy, kinetics, renal clearance, or efflux."
+  },
+  "native_parent_state_selectivity_audit": {
+    "36XI_A1DLZ_native_pose": {
+      "in_own_36XI": {
+        "clashes_2p5A": 0,
+        "min_dist_A": 2.97
+      },
+      "in_opposite_9KXT": {
+        "clashes_2p5A": 2,
+        "min_dist_A": 1.97
+      },
+      "in_inward_9LSZ": {
+        "clashes_2p5A": 21,
+        "min_dist_A": 0.9
+      }
+    },
+    "9KXT_A1L6U_native_pose": {
+      "in_own_9KXT": {
+        "clashes_2p5A": 0,
+        "min_dist_A": 3.08
+      },
+      "in_opposite_36XI": {
+        "clashes_2p5A": 0,
+        "min_dist_A": 2.87
+      },
+      "in_induced_9KXV": {
+        "clashes_2p5A": 5,
+        "min_dist_A": 0.49
+      },
+      "in_inward_9LSZ": {
+        "clashes_2p5A": 11,
+        "min_dist_A": 0.82
+      }
+    },
+    "9KXV_A1L6W_native_pose": {
+      "in_own_9KXV": {
+        "clashes_2p5A": 0,
+        "min_dist_A": 3.01
+      },
+      "in_inward_9LSZ": {
+        "clashes_2p5A": 22,
+        "min_dist_A": 1.05
+      }
+    }
+  },
+  "alignment_subset_sensitivity_audit": [
+    {
+      "analog_id": "SLCA-01",
+      "parent_pdb": "36XI",
+      "mcs_aligned_atoms": 24,
+      "mcs_core_rmsd_A": 0.891,
+      "mcs_direct_clashes": 0,
+      "mcs_refit_clashes": 0,
+      "aromatic_aligned_atoms": 6,
+      "aromatic_core_rmsd_A": 0.041,
+      "aromatic_direct_clashes": 2,
+      "aromatic_refit_clashes": 0,
+      "delta_direct_clashes_aro_minus_mcs": 2
+    },
+    {
+      "analog_id": "SLCA-02",
+      "parent_pdb": "36XI",
+      "mcs_aligned_atoms": 23,
+      "mcs_core_rmsd_A": 0.652,
+      "mcs_direct_clashes": 0,
+      "mcs_refit_clashes": 0,
+      "aromatic_aligned_atoms": 6,
+      "aromatic_core_rmsd_A": 0.041,
+      "aromatic_direct_clashes": 1,
+      "aromatic_refit_clashes": 0,
+      "delta_direct_clashes_aro_minus_mcs": 1
+    },
+    {
+      "analog_id": "SLCA-03",
+      "parent_pdb": "36XI",
+      "mcs_aligned_atoms": 23,
+      "mcs_core_rmsd_A": 0.432,
+      "mcs_direct_clashes": 0,
+      "mcs_refit_clashes": 0,
+      "aromatic_aligned_atoms": 6,
+      "aromatic_core_rmsd_A": 0.042,
+      "aromatic_direct_clashes": 2,
+      "aromatic_refit_clashes": 0,
+      "delta_direct_clashes_aro_minus_mcs": 2
+    },
+    {
+      "analog_id": "SLCA-04",
+      "parent_pdb": "36XI",
+      "mcs_aligned_atoms": 23,
+      "mcs_core_rmsd_A": 0.33,
+      "mcs_direct_clashes": 0,
+      "mcs_refit_clashes": 0,
+      "aromatic_aligned_atoms": 6,
+      "aromatic_core_rmsd_A": 0.016,
+      "aromatic_direct_clashes": 1,
+      "aromatic_refit_clashes": 0,
+      "delta_direct_clashes_aro_minus_mcs": 1
+    },
+    {
+      "analog_id": "SLCB-01",
+      "parent_pdb": "9KXT",
+      "mcs_aligned_atoms": 14,
+      "mcs_core_rmsd_A": 1.266,
+      "mcs_direct_clashes": 0,
+      "mcs_refit_clashes": 0,
+      "aromatic_aligned_atoms": 6,
+      "aromatic_core_rmsd_A": 0.035,
+      "aromatic_direct_clashes": 2,
+      "aromatic_refit_clashes": 0,
+      "delta_direct_clashes_aro_minus_mcs": 2
+    },
+    {
+      "analog_id": "SLCB-02",
+      "parent_pdb": "9KXT",
+      "mcs_aligned_atoms": 14,
+      "mcs_core_rmsd_A": 0.834,
+      "mcs_direct_clashes": 1,
+      "mcs_refit_clashes": 0,
+      "aromatic_aligned_atoms": 6,
+      "aromatic_core_rmsd_A": 0.033,
+      "aromatic_direct_clashes": 3,
+      "aromatic_refit_clashes": 3,
+      "delta_direct_clashes_aro_minus_mcs": 2
+    },
+    {
+      "analog_id": "SLCB-03",
+      "parent_pdb": "9KXT",
+      "mcs_aligned_atoms": 14,
+      "mcs_core_rmsd_A": 0.708,
+      "mcs_direct_clashes": 1,
+      "mcs_refit_clashes": 0,
+      "aromatic_aligned_atoms": 6,
+      "aromatic_core_rmsd_A": 0.034,
+      "aromatic_direct_clashes": 4,
+      "aromatic_refit_clashes": 2,
+      "delta_direct_clashes_aro_minus_mcs": 3
+    },
+    {
+      "analog_id": "SLCB-04",
+      "parent_pdb": "9KXT",
+      "mcs_aligned_atoms": 14,
+      "mcs_core_rmsd_A": 0.941,
+      "mcs_direct_clashes": 1,
+      "mcs_refit_clashes": 0,
+      "aromatic_aligned_atoms": 6,
+      "aromatic_core_rmsd_A": 0.016,
+      "aromatic_direct_clashes": 5,
+      "aromatic_refit_clashes": 4,
+      "delta_direct_clashes_aro_minus_mcs": 4
+    }
+  ],
+  "summary_checks": {
+    "all_roundtrips_passed": true,
+    "analog_zero_pains_all": true,
+    "analog_zero_brenk_all": true,
+    "analog_zero_lipinski_all": true,
+    "analog_zero_unassigned_chiral": true
+  }
+}

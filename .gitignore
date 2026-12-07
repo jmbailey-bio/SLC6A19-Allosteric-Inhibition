@@ -1,0 +1,18 @@
+# Local caches, downloaded mmCIF/API payloads, rendered PDF inspection images
+.cache/
+
+# Private local-only PI outreach drafts (NEVER commit or push)
+PI_Outreach_Email_Draft.md
+
+# Local review/lint reports
+RIGOR_SCORE.json
+REVIEWER2_REDTEAM_CHECKLIST.md
+REVIEWER2_REDTEAM_REPORT.json
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.venv/
+venv/

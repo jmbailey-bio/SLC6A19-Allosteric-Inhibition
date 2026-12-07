@@ -1,0 +1,183 @@
+{
+  "generated_utc": "2026-12-07T09:24:12Z",
+  "source": "OpenFDA /drug/event.json and /drug/label.json (live query)",
+  "denominators": {
+    "global_faers_total_reports": 21054159,
+    "pku_indication_stratum_total_reports": 10969,
+    "pku_indication_terms_exact": [
+      "Phenylketonuria",
+      "PHENYLKETONURIA",
+      "Hyperphenylalaninaemia",
+      "HYPERPHENYLALANINAEMIA",
+      "Hyperphenylalaninemia",
+      "HYPERPHENYLALANINEMIA"
+    ],
+    "drug_global_reports": {
+      "PEGVALIASE": 8518,
+      "SAPROPTERIN": 6413,
+      "SEPIAPTERIN": 190
+    },
+    "drug_pku_stratum_reports": {
+      "PEGVALIASE": 6178,
+      "SAPROPTERIN": 5206,
+      "SEPIAPTERIN": 36
+    },
+    "pegvaliase_sapropterin_co_reported_global": 551,
+    "pegvaliase_sapropterin_co_reported_pku": 521,
+    "pegvaliase_exclusive_pku_n": 5657,
+    "sapropterin_exclusive_pku_n": 4685
+  },
+  "pku_indication_casing_audit": {
+    "case_complete_6term_union": 10969,
+    "all_caps_3term_union": 5788,
+    "title_case_3term_union": 5181,
+    "per_term_total_reports": {
+      "Phenylketonuria": 5085,
+      "PHENYLKETONURIA": 5775,
+      "Hyperphenylalaninaemia": 185,
+      "HYPERPHENYLALANINAEMIA": 14,
+      "Hyperphenylalaninemia": 0,
+      "HYPERPHENYLALANINEMIA": 0
+    },
+    "per_drug_casing_breakdown": {
+      "PEGVALIASE": {
+        "case_complete_6term_union": 6178,
+        "all_caps_3term_union": 2381,
+        "title_case_3term_union": 3797,
+        "per_term_reports": {
+          "Phenylketonuria": 3788,
+          "PHENYLKETONURIA": 2372,
+          "Hyperphenylalaninaemia": 34,
+          "HYPERPHENYLALANINAEMIA": 10,
+          "Hyperphenylalaninemia": 0,
+          "HYPERPHENYLALANINEMIA": 0
+        }
+      },
+      "SAPROPTERIN": {
+        "case_complete_6term_union": 5206,
+        "all_caps_3term_union": 3619,
+        "title_case_3term_union": 1587,
+        "per_term_reports": {
+          "Phenylketonuria": 1511,
+          "PHENYLKETONURIA": 3615,
+          "Hyperphenylalaninaemia": 145,
+          "HYPERPHENYLALANINAEMIA": 5,
+          "Hyperphenylalaninemia": 0,
+          "HYPERPHENYLALANINEMIA": 0
+        }
+      },
+      "SEPIAPTERIN": {
+        "case_complete_6term_union": 36,
+        "all_caps_3term_union": 0,
+        "title_case_3term_union": 36,
+        "per_term_reports": {
+          "Phenylketonuria": 32,
+          "PHENYLKETONURIA": 0,
+          "Hyperphenylalaninaemia": 7,
+          "HYPERPHENYLALANINAEMIA": 0,
+          "Hyperphenylalaninemia": 0,
+          "HYPERPHENYLALANINEMIA": 0
+        }
+      }
+    }
+  },
+  "endpoint_background_counts": {
+    "Anaphylaxis_Strict": {
+      "global_events": 84561,
+      "pku_stratum_events": 304,
+      "both_peg_sap_pku_events": 26
+    },
+    "Hypersensitivity_Angioedema": {
+      "global_events": 376364,
+      "pku_stratum_events": 700,
+      "both_peg_sap_pku_events": 69
+    },
+    "Injection_Site_Reactions": {
+      "global_events": 493522,
+      "pku_stratum_events": 1264,
+      "both_peg_sap_pku_events": 120
+    },
+    "Arthralgia_Musculoskeletal": {
+      "global_events": 660659,
+      "pku_stratum_events": 1133,
+      "both_peg_sap_pku_events": 121
+    },
+    "Gastrointestinal_Common": {
+      "global_events": 1726674,
+      "pku_stratum_events": 1154,
+      "both_peg_sap_pku_events": 38
+    }
+  },
+  "temporal_yearly_audit_2018_2026": {
+    "2018": {
+      "pegvaliase_all": 156,
+      "pegvaliase_anaphylaxis": 1,
+      "sapropterin_all": 521,
+      "sapropterin_anaphylaxis": 0,
+      "sepiapterin_all": 0
+    },
+    "2019": {
+      "pegvaliase_all": 1038,
+      "pegvaliase_anaphylaxis": 36,
+      "sapropterin_all": 726,
+      "sapropterin_anaphylaxis": 3,
+      "sepiapterin_all": 0
+    },
+    "2020": {
+      "pegvaliase_all": 1207,
+      "pegvaliase_anaphylaxis": 57,
+      "sapropterin_all": 583,
+      "sapropterin_anaphylaxis": 5,
+      "sepiapterin_all": 0
+    },
+    "2021": {
+      "pegvaliase_all": 1114,
+      "pegvaliase_anaphylaxis": 45,
+      "sapropterin_all": 550,
+      "sapropterin_anaphylaxis": 2,
+      "sepiapterin_all": 0
+    },
+    "2022": {
+      "pegvaliase_all": 860,
+      "pegvaliase_anaphylaxis": 36,
+      "sapropterin_all": 340,
+      "sapropterin_anaphylaxis": 4,
+      "sepiapterin_all": 0
+    },
+    "2023": {
+      "pegvaliase_all": 1027,
+      "pegvaliase_anaphylaxis": 39,
+      "sapropterin_all": 339,
+      "sapropterin_anaphylaxis": 1,
+      "sepiapterin_all": 0
+    },
+    "2024": {
+      "pegvaliase_all": 1148,
+      "pegvaliase_anaphylaxis": 58,
+      "sapropterin_all": 447,
+      "sapropterin_anaphylaxis": 7,
+      "sepiapterin_all": 0
+    },
+    "2025": {
+      "pegvaliase_all": 1082,
+      "pegvaliase_anaphylaxis": 54,
+      "sapropterin_all": 363,
+      "sapropterin_anaphylaxis": 4,
+      "sepiapterin_all": 4
+    },
+    "2026": {
+      "pegvaliase_all": 886,
+      "pegvaliase_anaphylaxis": 39,
+      "sapropterin_all": 281,
+      "sapropterin_anaphylaxis": 4,
+      "sepiapterin_all": 186
+    }
+  },
+  "epistemology_caveats": [
+    "OpenFDA FAERS counts reflect spontaneous individual case safety reports (ICSRs), not deduplicated unique patients or clinical incidence.",
+    "Case-complete PKU indication querying includes both Title Case and ALL-CAPS MedDRA indication strings observed in FAERS.",
+    "Pegvaliase-pqpz carries an FDA Boxed Warning and mandatory REMS program for anaphylaxis, introducing notoriety and stimulated reporting bias.",
+    "Sepiapterin (Sephience) reflects early post-marketing launch volume (Weber effect window); low counts preclude stable safety inference.",
+    "Head-to-head PKU comparison excludes co-reported Pegvaliase + Sapropterin ICSRs to guarantee strict 2x2 mutual exclusivity."
+  ]
+}

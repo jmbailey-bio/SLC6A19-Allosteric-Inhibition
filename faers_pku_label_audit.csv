@@ -1,0 +1,4 @@
+drug_key,generic_name_exact,brand_name,n_spl_records,latest_effective_time,set_id,has_boxed_warning,boxed_warning_chars,kw_anaphylaxis,kw_hypersensitivity,kw_rems,kw_epinephrine,kw_angioedema,kw_serum_sickness,boxed_warning_excerpt
+PEGVALIASE,PEGVALIASE-PQPZ,Palynziq,1,20260302,6dba844a-db02-44f8-8593-ce497ed9406c,True,3077,45,29,10,19,8,9,WARNING: ANAPHYLAXIS Anaphylaxis has been reported after administration of PALYNZIQ and may occur at any time during treatment [see Warnings and Precautions (5.1) ] . Administer the initial dose of PALYNZIQ under the supervision of a healthcare provider equipp
+SAPROPTERIN,SAPROPTERIN DIHYDROCHLORIDE,sapropterin dihydrochloride,16,20260806,c4d92cce-e899-4f14-b19c-5e17f9922215,False,0,10,5,0,0,0,0,
+SEPIAPTERIN,SEPIAPTERIN,Sephience,2,20260424,32ac719c-49f0-4105-9c46-18c19583a5c2,False,0,0,0,0,0,0,0,
