@@ -1,5 +1,7 @@
 # Structural Deconvolution of Human SLC6A19 (B⁰AT1) Allosteric Inhibition Across 14 Cryo-EM States
 
+Not yet passed internal AI review.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24926298.svg)](https://doi.org/10.5281/zenodo.24926298)
 [![Verified Reproducible](https://github.com/jmbailey-bio/SLC6A19-Allosteric-Inhibition/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/SLC6A19-Allosteric-Inhibition/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
