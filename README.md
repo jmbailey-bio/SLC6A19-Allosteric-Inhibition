@@ -3,14 +3,14 @@
 Not yet passed internal AI review.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24926298.svg)](https://doi.org/10.5281/zenodo.24926298)
-[![Verified Reproducible](https://github.com/jmbailey-bio/SLC6A19-Allosteric-Inhibition/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/SLC6A19-Allosteric-Inhibition/actions/workflows/verify.yml)
+[![Source and artifact checks](https://github.com/jmbailey-bio/SLC6A19-Allosteric-Inhibition/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/SLC6A19-Allosteric-Inhibition/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Author:** Jacob M. Bailey · Independent Researcher · ORCID [`0009-0000-6433-5772`](https://orcid.org/0009-0000-6433-5772)
 
 ## Overview
 
-This open-science repository provides a 100% live-verified, reproducible multi-modal computational analysis of **14 freshly released 2025–2026 cryo-EM structures of human SLC6A19 (B⁰AT1)** across four independent structural biology teams (Pfizer R&D `36XE`–`36XI`; University of Tokyo / Kyoto University / Mitsubishi Tanabe `9KXT`–`9KXV`, `9LSZ`; Aarhus/DANDRITE `34OA`–`34OH`; SUSTech/Yan `9VA2`), integrated with live ClinVar Hartnup disorder 3D variant mapping, Open Targets Platform v4 genetic constraint, indication-stratified OpenFDA FAERS pharmacovigilance, ClinicalTrials.gov v2 PKU pipeline auditing (`N = 72` verified trials), and RDKit 3D conformer validation of eight unsynthesized, unassayed, peripherally restricted allosteric analog hypotheses.
+This open-science repository provides a multi-modal computational analysis of **14 freshly released 2025–2026 cryo-EM structures of human SLC6A19 (B⁰AT1)** across four independent structural biology teams (Pfizer R&D `36XE`–`36XI`; University of Tokyo / Kyoto University / Mitsubishi Tanabe `9KXT`–`9KXV`, `9LSZ`; Aarhus/DANDRITE `34OA`–`34OH`; SUSTech/Yan `9VA2`), integrated with live ClinVar Hartnup disorder 3D variant mapping, Open Targets Platform v4 genetic constraint, indication-stratified OpenFDA FAERS pharmacovigilance, ClinicalTrials.gov v2 PKU pipeline auditing (`N = 72` verified trials), and RDKit 3D conformer validation of eight unsynthesized, unassayed, peripherally restricted allosteric analog hypotheses.
 
 ## Key Quantitative Findings
 
